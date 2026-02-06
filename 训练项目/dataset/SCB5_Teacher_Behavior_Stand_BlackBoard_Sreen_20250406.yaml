@@ -1,0 +1,10 @@
+# 数据集根目录（一定要有！！）
+path: C:/Users/fuyou/Desktop/classvision/dataset
+train: SCB5_Teacher_Behavior_Stand_BlackBoard_Sreen_20250406/images/train
+val: SCB5_Teacher_Behavior_Stand_BlackBoard_Sreen_20250406/images/val
+
+# number of classes
+nc: 8
+
+# class names
+names: ['guide','answer','On-stage interaction','blackboard-writing', 'teacher', 'stand', 'screen','blackBoard']
